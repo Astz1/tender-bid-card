@@ -1,1 +1,0 @@
-# tender-bid-card
