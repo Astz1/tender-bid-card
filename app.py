@@ -381,9 +381,9 @@ with st.sidebar:
     api_key = st.text_input("Gemini API Key", value=default_key, type="password")
     model_name = st.selectbox(
         "Gemini Model",
-        options=["gemini-2.5-flash", "gemini-2.0-flash"],
+        options=["gemini-3.8-flash", "gemini-2.0-flash"],
         index=0,
-        help="gemini-2.5-flash is recommended for fast multimodal table reading and bounding box detection."
+        help="gemini-3.8-flash is recommended for fast multimodal table reading."
     )
 
 uploaded_pdf = st.file_uploader("Upload Tender NIT / Bid Document (PDF)", type=["pdf"])
